@@ -1,0 +1,77 @@
+﻿Available GPUs: CUDA_VISIBLE_DEVICES = 0
+Sequential(
+  (0): Linear(in_features=16978, out_features=512, bias=True)
+  (1): ReLU()
+  (2): Linear(in_features=512, out_features=384, bias=True)
+  (3): ReLU()
+  (4): Linear(in_features=384, out_features=256, bias=True)
+  (5): ReLU()
+  (6): Linear(in_features=256, out_features=128, bias=True)
+)
+Sequential(
+  (0): Linear(in_features=128, out_features=100, bias=True)
+  (1): ReLU()
+  (2): Dropout(p=0.2, inplace=False)
+  (3): Linear(in_features=100, out_features=100, bias=True)
+  (4): ReLU()
+  (5): Dropout(p=0.2, inplace=False)
+  (6): Linear(in_features=100, out_features=2, bias=True)
+  (7): Softmax(dim=1)
+)
+python.exe : <CODE_DIR>\losses.py:196: UserWarning: The use of `x.T` on tensors of dimen
+sion other than 2 to reverse their shape is deprecated and it will throw an error in a future release. Consider `x.mT` 
+to transpose batches of matricesor `x.permute(*torch.arange(x.ndim - 1, -1, -1))` to reverse the dimensions of a tensor
+. (Triggered internally at  ..\aten\src\ATen\native\TensorShape.cpp:2985.)
+At <PROJECT_ROOT>\run_tta_androzoo.ps1:51 char:1
++ & $py -u relabel.py `
++ ~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (<LOCAL_PATH> [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  y_norm = y.norm(dim=1).T
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0

@@ -1,0 +1,24 @@
+date	Correct	Wrong	Benign	Mal	New_fam_cnt	New_fam	Unique_fam
+2020-01	183	17	148	52	16	virtualapp,iconhider,lockscreen	benign,adware,execdownload,iconhider,syringe,virtualapp,fakeapp,triada,lockscreen,clicks,packed,windows,smsreg,dnotua,resharer,spyware
+2020-02	151	49	120	80	4	glodeagl,kuguo,goldeneagle,congur	execdownload,adware,benign,infosteal,ewind,congur,spyware,hiddad,virtualapp,goldeneagle,clicks,unknown,dnotua,glodeagl,shedun,boogr,kuguo,triada
+2020-03	167	33	153	47	1	booster	infosteal,benign,adware,ewind,execdownload,resharer,hypay,virtualapp,boogr,spyware,fakeapp,smsreg,wapron,booster,dnotua,styricka
+2020-04	175	25	135	65	2	fakeinst,robtes	benign,infosteal,execdownload,spyware,hiddad,adware,fakeapp,resharer,clicks,fakeinst,spynote,packed,robtes,wapron,goldeneagle,smsreg,boogr
+2020-05	182	18	136	64	5	mobby,fakeadblocker	benign,infosteal,packed,hiddad,fakeadblocker,ewind,adware,resharer,dnotua,smsreg,execdownload,mobby,tool,unknown,fakeapp,clicks,smspay,styricka
+2020-06	177	23	119	81	2	teddad,blacklister	resharer,infosteal,hiddad,hqwar,execdownload,benign,smforw,jocker,ewind,adware,packed,wapron,smspay,robtes,spynote,fakeadblocker,blacklister,styricka,mobtool,fakeapp,smsreg,boogr,clicks,teddad,dnotua
+2020-07	146	54	125	75	0		benign,infosteal,adware,mobby,execdownload,spyware,styricka,mobtool,ewind
+2020-08	184	16	148	52	0		benign,adware,execdownload,blacklister,infosteal,dnotua,smsreg,styricka
+2020-09	180	20	134	66	7	monitorminor,rogueware,mcalprotect,vmvol,funpay	hiddad,benign,infosteal,hqwar,vmvol,execdownload,jocker,mobidash,rogueware,adware,smspay,funpay,hiddenads,monitorminor,packed,mcalprotect,teddad
+2020-10	166	34	121	79	3	multiple,fakecop	benign,adware,infosteal,execdownload,fakecop,linux,boogr,dnotua,ewind,blacklister,spyware,hqwar,multiple,smforw,fakeadblocker
+2020-11	184	16	92	108	0		infosteal,boogr,benign,execdownload,fakecop,adware,ewind,smspay,mobtool,fakeadblocker,packed,smsreg,styricka,smforw
+2020-12	181	19	180	20	0		benign,adware,ewind,spynote,packed,spyware,infosteal,windows
+2021-01	188	12	128	72	15	geinimi,droiddreamlight	benign,adware,execdownload,droiddreamlight,geinimi,packed,hiddad,blacklister,infosteal,smforw,joker,unknown,smsreg
+2021-02	183	17	162	38	1	spyagent	benign,packed,smspay,spyagent,infosteal,adware,execdownload,fakeapp,smsreg,spyware,joker
+2021-03	175	25	124	76	10	gustuff	gustuff,infosteal,benign,blacklister,execdownload,packed,spyware,ewind,adware,mobby,joker,smsreg,hiddad
+2021-04	188	12	129	71	10	smsthief,polph,spymax,ibec	benign,execdownload,joker,adware,polph,infosteal,packed,spymax,clicks,fakeapp,smsthief,ibec,resharer
+2021-05	178	22	139	61	8	twmobo,server,ogel,fakedoc	infosteal,benign,smspay,execdownload,packed,fakedoc,wroba,boogr,server,joker,polph,clicks,spynote,ogel,smforw,twmobo,unknown
+2021-06	189	11	161	39	1	droidkungfu	benign,infosteal,execdownload,lockscreen,hiddad,packed,smspay,adware,joker,droidkungfu,jocker
+2021-07	180	20	127	73	1	exploit	infosteal,benign,exploit,droidkungfu,execdownload,piom,jocker,lockscreen,joker,wapron,adware,packed
+2021-08	145	55	94	106	0		execdownload,infosteal,benign,spyware,blacklister,fakeadblocker,clicks
+2021-09	179	21	126	74	0		benign,infosteal,execdownload,packed,hiddad,piom,adware,ewind,smspay,smsreg,fakeadblocker,styricka
+2021-10	186	14	106	94	0		benign,hqwar,execdownload,infosteal,smsreg,wroba
+2021-11	188	12	147	53	0		infosteal,server,benign,wroba,execdownload,adware,spyware,packed,clicks,wapron,smsreg,piom,unknown

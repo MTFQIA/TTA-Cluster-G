@@ -1,0 +1,677 @@
+﻿Available GPUs: CUDA_VISIBLE_DEVICES = 0
+Sequential(
+  (0): Linear(in_features=1159, out_features=512, bias=True)
+  (1): ReLU()
+  (2): Linear(in_features=512, out_features=384, bias=True)
+  (3): ReLU()
+  (4): Linear(in_features=384, out_features=256, bias=True)
+  (5): ReLU()
+  (6): Linear(in_features=256, out_features=128, bias=True)
+)
+Sequential(
+  (0): Linear(in_features=128, out_features=100, bias=True)
+  (1): ReLU()
+  (2): Dropout(p=0.2, inplace=False)
+  (3): Linear(in_features=100, out_features=100, bias=True)
+  (4): ReLU()
+  (5): Dropout(p=0.2, inplace=False)
+  (6): Linear(in_features=100, out_features=2, bias=True)
+  (7): Softmax(dim=1)
+)
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4991 loss_u=2.293 loss_a=0.319
+[TTA] epoch 2/3 used=9982 loss_u=2.301 loss_a=0.313
+[TTA] epoch 3/3 used=14973 loss_u=2.265 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.1030->0.1022 ratio=0.992 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+python.exe : <CODE_DIR>\losses.py:196: UserWarning: The use of `x.T` on tensors of dimen
+sion other than 2 to reverse their shape is deprecated and it will throw an error in a future release. Consider `x.mT` 
+to transpose batches of matricesor `x.permute(*torch.arange(x.ndim - 1, -1, -1))` to reverse the dimensions of a tensor
+. (Triggered internally at  ..\aten\src\ATen\native\TensorShape.cpp:2985.)
+At <PROJECT_ROOT>\run_tta.ps1:40 char:1
++ & $py -u relabel.py `
++ ~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (<LOCAL_PATH> [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  y_norm = y.norm(dim=1).T
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=3185 loss_u=2.325 loss_a=0.313
+[TTA] epoch 2/3 used=6370 loss_u=2.310 loss_a=0.313
+[TTA] epoch 3/3 used=9555 loss_u=2.271 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0873->0.0882 ratio=1.011 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=3365 loss_u=2.380 loss_a=0.313
+[TTA] epoch 2/3 used=6730 loss_u=2.361 loss_a=0.314
+[TTA] epoch 3/3 used=10095 loss_u=2.318 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0960->0.1025 ratio=1.068 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=3886 loss_u=2.287 loss_a=0.313
+[TTA] epoch 2/3 used=7772 loss_u=2.301 loss_a=0.313
+[TTA] epoch 3/3 used=11658 loss_u=2.276 loss_a=0.315
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0916->0.0859 ratio=0.938 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4865 loss_u=2.130 loss_a=0.314
+[TTA] epoch 2/3 used=9730 loss_u=2.563 loss_a=0.321
+[TTA] epoch 3/3 used=14595 loss_u=2.121 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0909->0.0985 ratio=1.084 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=3384 loss_u=2.672 loss_a=0.313
+[TTA] epoch 2/3 used=6768 loss_u=2.673 loss_a=0.313
+[TTA] epoch 3/3 used=10152 loss_u=2.691 loss_a=0.313
+[TTA] done clusters=15 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0919->0.0940 ratio=1.023 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=2520 loss_u=2.300 loss_a=0.313
+[TTA] epoch 2/3 used=5040 loss_u=2.304 loss_a=0.313
+[TTA] epoch 3/3 used=7560 loss_u=2.295 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0937->0.0984 ratio=1.051 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=2436 loss_u=2.327 loss_a=0.313
+[TTA] epoch 2/3 used=4872 loss_u=2.320 loss_a=0.313
+[TTA] epoch 3/3 used=7308 loss_u=2.312 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0920->0.0903 ratio=0.982 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4984 loss_u=2.352 loss_a=0.313
+[TTA] epoch 2/3 used=9968 loss_u=2.329 loss_a=0.313
+[TTA] epoch 3/3 used=14952 loss_u=2.285 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0913->0.0987 ratio=1.081 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4989 loss_u=2.273 loss_a=0.313
+[TTA] epoch 2/3 used=9978 loss_u=2.269 loss_a=0.313
+[TTA] epoch 3/3 used=14967 loss_u=2.231 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0962->0.1032 ratio=1.073 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4972 loss_u=2.306 loss_a=0.313
+[TTA] epoch 2/3 used=9944 loss_u=2.260 loss_a=0.313
+[TTA] epoch 3/3 used=14916 loss_u=2.260 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0899->0.0837 ratio=0.931 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4991 loss_u=2.387 loss_a=0.313
+[TTA] epoch 2/3 used=9982 loss_u=2.372 loss_a=0.313
+[TTA] epoch 3/3 used=14973 loss_u=2.352 loss_a=0.314
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0928->0.0840 ratio=0.905 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4983 loss_u=2.260 loss_a=0.313
+[TTA] epoch 2/3 used=9966 loss_u=2.249 loss_a=0.313
+[TTA] epoch 3/3 used=14949 loss_u=2.254 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0885->0.0773 ratio=0.873 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4981 loss_u=2.284 loss_a=0.313
+[TTA] epoch 2/3 used=9962 loss_u=2.275 loss_a=0.313
+[TTA] epoch 3/3 used=14943 loss_u=2.223 loss_a=0.314
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0944->0.0984 ratio=1.043 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4983 loss_u=3.052 loss_a=0.313
+[TTA] epoch 2/3 used=9966 loss_u=3.053 loss_a=0.313
+[TTA] epoch 3/3 used=14949 loss_u=3.026 loss_a=0.313
+[TTA] done clusters=20 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0931->0.0947 ratio=1.017 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4430 loss_u=2.707 loss_a=0.320
+[TTA] epoch 2/3 used=8860 loss_u=2.674 loss_a=0.313
+[TTA] epoch 3/3 used=13290 loss_u=2.658 loss_a=0.313
+[TTA] done clusters=15 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0953->0.0975 ratio=1.024 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4985 loss_u=2.354 loss_a=0.313
+[TTA] epoch 2/3 used=9970 loss_u=2.341 loss_a=0.313
+[TTA] epoch 3/3 used=14955 loss_u=2.326 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0863->0.0981 ratio=1.137 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4989 loss_u=2.951 loss_a=0.313
+[TTA] epoch 2/3 used=9978 loss_u=2.930 loss_a=0.313
+[TTA] epoch 3/3 used=14967 loss_u=2.888 loss_a=0.321
+[TTA] done clusters=20 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0750->0.0846 ratio=1.128 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4994 loss_u=2.698 loss_a=0.313
+[TTA] epoch 2/3 used=9988 loss_u=2.668 loss_a=0.313
+[TTA] epoch 3/3 used=14982 loss_u=2.653 loss_a=0.313
+[TTA] done clusters=15 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0937->0.0887 ratio=0.947 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4989 loss_u=2.329 loss_a=0.313
+[TTA] epoch 2/3 used=9978 loss_u=2.315 loss_a=0.314
+[TTA] epoch 3/3 used=14967 loss_u=2.300 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0882->0.0888 ratio=1.007 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4250 loss_u=3.034 loss_a=0.313
+[TTA] epoch 2/3 used=8500 loss_u=2.983 loss_a=0.313
+[TTA] epoch 3/3 used=12750 loss_u=3.001 loss_a=0.314
+[TTA] done clusters=20 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0826->0.0791 ratio=0.957 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4969 loss_u=2.287 loss_a=0.313
+[TTA] epoch 2/3 used=9938 loss_u=2.280 loss_a=0.314
+[TTA] epoch 3/3 used=14907 loss_u=2.257 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0930->0.0932 ratio=1.002 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4975 loss_u=2.675 loss_a=0.314
+[TTA] epoch 2/3 used=9950 loss_u=2.674 loss_a=0.313
+[TTA] epoch 3/3 used=14925 loss_u=2.664 loss_a=0.313
+[TTA] done clusters=15 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0951->0.0905 ratio=0.951 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4957 loss_u=3.016 loss_a=0.313
+[TTA] epoch 2/3 used=9914 loss_u=3.020 loss_a=0.313
+[TTA] epoch 3/3 used=14871 loss_u=3.006 loss_a=0.313
+[TTA] done clusters=20 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0910->0.0946 ratio=1.040 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4931 loss_u=2.277 loss_a=0.313
+[TTA] epoch 2/3 used=9862 loss_u=2.242 loss_a=0.313
+[TTA] epoch 3/3 used=14793 loss_u=2.246 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0827->0.0827 ratio=1.000 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4954 loss_u=3.006 loss_a=0.313
+[TTA] epoch 2/3 used=9908 loss_u=2.975 loss_a=0.314
+[TTA] epoch 3/3 used=14862 loss_u=2.965 loss_a=0.313
+[TTA] done clusters=20 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0935->0.0977 ratio=1.045 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4939 loss_u=2.733 loss_a=0.313
+[TTA] epoch 2/3 used=9878 loss_u=2.723 loss_a=0.313
+[TTA] epoch 3/3 used=14817 loss_u=2.692 loss_a=0.313
+[TTA] done clusters=15 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0887->0.0913 ratio=1.030 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4946 loss_u=2.750 loss_a=0.313
+[TTA] epoch 2/3 used=9892 loss_u=2.716 loss_a=0.313
+[TTA] epoch 3/3 used=14838 loss_u=2.717 loss_a=0.313
+[TTA] done clusters=15 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0886->0.0912 ratio=1.030 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4934 loss_u=2.689 loss_a=0.321
+[TTA] epoch 2/3 used=9868 loss_u=2.702 loss_a=0.313
+[TTA] epoch 3/3 used=14802 loss_u=2.653 loss_a=0.313
+[TTA] done clusters=15 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0855->0.0845 ratio=0.988 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4946 loss_u=2.278 loss_a=0.313
+[TTA] epoch 2/3 used=9892 loss_u=2.293 loss_a=0.313
+[TTA] epoch 3/3 used=14838 loss_u=2.258 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0879->0.0916 ratio=1.041 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4824 loss_u=2.350 loss_a=0.313
+[TTA] epoch 2/3 used=9648 loss_u=2.340 loss_a=0.313
+[TTA] epoch 3/3 used=14472 loss_u=2.296 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0922->0.0927 ratio=1.004 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=3111 loss_u=2.290 loss_a=0.315
+[TTA] epoch 2/3 used=6222 loss_u=2.314 loss_a=0.320
+[TTA] epoch 3/3 used=9333 loss_u=2.319 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0913->0.0916 ratio=1.004 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4959 loss_u=3.198 loss_a=0.316
+[TTA] epoch 2/3 used=9918 loss_u=3.177 loss_a=0.313
+[TTA] epoch 3/3 used=14877 loss_u=3.185 loss_a=0.313
+[TTA] done clusters=25 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0946->0.0928 ratio=0.981 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4963 loss_u=2.297 loss_a=0.313
+[TTA] epoch 2/3 used=9926 loss_u=2.292 loss_a=0.313
+[TTA] epoch 3/3 used=14889 loss_u=2.277 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0709->0.0709 ratio=1.000 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4975 loss_u=2.995 loss_a=0.313
+[TTA] epoch 2/3 used=9950 loss_u=2.956 loss_a=0.313
+[TTA] epoch 3/3 used=14925 loss_u=2.958 loss_a=0.313
+[TTA] done clusters=20 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0961->0.0961 ratio=1.000 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4970 loss_u=2.256 loss_a=0.313
+[TTA] epoch 2/3 used=9940 loss_u=2.242 loss_a=0.313
+[TTA] epoch 3/3 used=14910 loss_u=2.224 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0920->0.0924 ratio=1.004 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4931 loss_u=3.203 loss_a=0.313
+[TTA] epoch 2/3 used=9862 loss_u=3.213 loss_a=0.313
+[TTA] epoch 3/3 used=14793 loss_u=3.135 loss_a=0.319
+[TTA] done clusters=25 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0787->0.0791 ratio=1.005 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4917 loss_u=2.257 loss_a=0.314
+[TTA] epoch 2/3 used=9834 loss_u=2.161 loss_a=0.313
+[TTA] epoch 3/3 used=14751 loss_u=2.201 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0875->0.0872 ratio=0.998 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4950 loss_u=2.677 loss_a=0.314
+[TTA] epoch 2/3 used=9900 loss_u=2.661 loss_a=0.319
+[TTA] epoch 3/3 used=14850 loss_u=2.672 loss_a=0.314
+[TTA] done clusters=15 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0889->0.0891 ratio=1.002 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4926 loss_u=3.222 loss_a=0.313
+[TTA] epoch 2/3 used=9852 loss_u=3.176 loss_a=0.313
+[TTA] epoch 3/3 used=14778 loss_u=3.127 loss_a=0.313
+[TTA] done clusters=25 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0885->0.0911 ratio=1.030 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4968 loss_u=2.270 loss_a=0.313
+[TTA] epoch 2/3 used=9936 loss_u=2.258 loss_a=0.314
+[TTA] epoch 3/3 used=14904 loss_u=2.161 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0940->0.0924 ratio=0.983 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4974 loss_u=2.715 loss_a=0.313
+[TTA] epoch 2/3 used=9948 loss_u=2.661 loss_a=0.313
+[TTA] epoch 3/3 used=14922 loss_u=2.634 loss_a=0.314
+[TTA] done clusters=15 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0957->0.0959 ratio=1.002 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4970 loss_u=2.618 loss_a=0.317
+[TTA] epoch 2/3 used=9940 loss_u=2.589 loss_a=0.314
+[TTA] epoch 3/3 used=14910 loss_u=2.629 loss_a=0.313
+[TTA] done clusters=15 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0952->0.0944 ratio=0.992 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4981 loss_u=2.315 loss_a=0.313
+[TTA] epoch 2/3 used=9962 loss_u=2.254 loss_a=0.314
+[TTA] epoch 3/3 used=14943 loss_u=2.248 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0974->0.0964 ratio=0.990 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4965 loss_u=2.345 loss_a=0.314
+[TTA] epoch 2/3 used=9930 loss_u=2.292 loss_a=0.321
+[TTA] epoch 3/3 used=14895 loss_u=2.302 loss_a=0.314
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0918->0.0860 ratio=0.936 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4977 loss_u=2.399 loss_a=0.313
+[TTA] epoch 2/3 used=9954 loss_u=2.366 loss_a=0.313
+[TTA] epoch 3/3 used=14931 loss_u=2.348 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.1075->0.1091 ratio=1.015 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=3327 loss_u=2.344 loss_a=0.313
+[TTA] epoch 2/3 used=6654 loss_u=2.320 loss_a=0.314
+[TTA] epoch 3/3 used=9981 loss_u=2.320 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.1007->0.1013 ratio=1.006 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=3150 loss_u=2.357 loss_a=0.313
+[TTA] epoch 2/3 used=6300 loss_u=2.403 loss_a=0.313
+[TTA] epoch 3/3 used=9450 loss_u=2.316 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0816->0.0832 ratio=1.019 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=3410 loss_u=2.323 loss_a=0.313
+[TTA] epoch 2/3 used=6820 loss_u=2.301 loss_a=0.316
+[TTA] epoch 3/3 used=10230 loss_u=2.299 loss_a=0.314
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0933->0.0927 ratio=0.994 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=3770 loss_u=2.747 loss_a=0.314
+[TTA] epoch 2/3 used=7540 loss_u=2.774 loss_a=0.321
+[TTA] epoch 3/3 used=11310 loss_u=2.745 loss_a=0.313
+[TTA] done clusters=15 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0936->0.0950 ratio=1.014 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=3596 loss_u=2.359 loss_a=0.313
+[TTA] epoch 2/3 used=7192 loss_u=2.307 loss_a=0.313
+[TTA] epoch 3/3 used=10788 loss_u=2.372 loss_a=0.314
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0915->0.0932 ratio=1.018 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=1905 loss_u=2.295 loss_a=0.328
+[TTA] epoch 2/3 used=3810 loss_u=2.278 loss_a=0.315
+[TTA] epoch 3/3 used=5715 loss_u=2.284 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0709->0.0714 ratio=1.007 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=1265 loss_u=2.259 loss_a=0.314
+[TTA] epoch 2/3 used=2530 loss_u=2.255 loss_a=0.313
+[TTA] epoch 3/3 used=3795 loss_u=2.258 loss_a=0.314
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0696->0.0696 ratio=1.000 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=1399 loss_u=2.355 loss_a=0.314
+[TTA] epoch 2/3 used=2798 loss_u=2.344 loss_a=0.322
+[TTA] epoch 3/3 used=4197 loss_u=2.337 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0743->0.0751 ratio=1.010 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=1871 loss_u=2.268 loss_a=0.313
+[TTA] epoch 2/3 used=3742 loss_u=2.282 loss_a=0.313
+[TTA] epoch 3/3 used=5613 loss_u=2.261 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0967->0.0967 ratio=1.000 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=2989 loss_u=2.320 loss_a=0.314
+[TTA] epoch 2/3 used=5978 loss_u=2.309 loss_a=0.313
+[TTA] epoch 3/3 used=8967 loss_u=2.303 loss_a=0.319
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.1014->0.1014 ratio=1.000 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=1764 loss_u=2.337 loss_a=0.313
+[TTA] epoch 2/3 used=3528 loss_u=2.352 loss_a=0.314
+[TTA] epoch 3/3 used=5292 loss_u=2.352 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0901->0.0901 ratio=1.000 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=2914 loss_u=2.261 loss_a=0.314
+[TTA] epoch 2/3 used=5828 loss_u=2.241 loss_a=0.313
+[TTA] epoch 3/3 used=8742 loss_u=2.197 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0714->0.0714 ratio=1.000 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=987 loss_u=1.395 loss_a=0.314
+[TTA] epoch 2/3 used=1974 loss_u=1.372 loss_a=0.314
+[TTA] epoch 3/3 used=2961 loss_u=1.365 loss_a=0.314
+[TTA] done clusters=4 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0942->0.0942 ratio=1.000 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=1442 loss_u=2.293 loss_a=0.314
+[TTA] epoch 2/3 used=2884 loss_u=2.307 loss_a=0.315
+[TTA] epoch 3/3 used=4326 loss_u=2.292 loss_a=0.315
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0929->0.0936 ratio=1.007 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=1836 loss_u=2.800 loss_a=0.314
+[TTA] epoch 2/3 used=3672 loss_u=2.783 loss_a=0.313
+[TTA] epoch 3/3 used=5508 loss_u=2.675 loss_a=0.322
+[TTA] done clusters=15 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0806->0.0812 ratio=1.007 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=1791 loss_u=2.089 loss_a=0.313
+[TTA] epoch 2/3 used=3582 loss_u=2.068 loss_a=0.313
+[TTA] epoch 3/3 used=5373 loss_u=2.069 loss_a=0.314
+[TTA] done clusters=8 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0793->0.0793 ratio=1.000 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4765 loss_u=2.721 loss_a=0.318
+[TTA] epoch 2/3 used=9530 loss_u=2.684 loss_a=0.314
+[TTA] epoch 3/3 used=14295 loss_u=2.652 loss_a=0.313
+[TTA] done clusters=15 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0617->0.0604 ratio=0.980 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=2966 loss_u=2.265 loss_a=0.313
+[TTA] epoch 2/3 used=5932 loss_u=2.254 loss_a=0.313
+[TTA] epoch 3/3 used=8898 loss_u=2.276 loss_a=0.317
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0981->0.0968 ratio=0.986 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=2478 loss_u=2.368 loss_a=0.318
+[TTA] epoch 2/3 used=4956 loss_u=2.372 loss_a=0.313
+[TTA] epoch 3/3 used=7434 loss_u=2.355 loss_a=0.314
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0936->0.0956 ratio=1.022 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4970 loss_u=2.308 loss_a=0.313
+[TTA] epoch 2/3 used=9940 loss_u=2.304 loss_a=0.313
+[TTA] epoch 3/3 used=14910 loss_u=2.278 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0875->0.0863 ratio=0.986 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4983 loss_u=2.608 loss_a=0.313
+[TTA] epoch 2/3 used=9966 loss_u=2.600 loss_a=0.313
+[TTA] epoch 3/3 used=14949 loss_u=2.571 loss_a=0.314
+[TTA] done clusters=15 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0849->0.0837 ratio=0.986 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=2989 loss_u=2.357 loss_a=0.314
+[TTA] epoch 2/3 used=5978 loss_u=2.343 loss_a=0.313
+[TTA] epoch 3/3 used=8967 loss_u=2.325 loss_a=0.313
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0960->0.0960 ratio=1.000 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4953 loss_u=2.294 loss_a=0.313
+[TTA] epoch 2/3 used=9906 loss_u=2.275 loss_a=0.313
+[TTA] epoch 3/3 used=14859 loss_u=2.183 loss_a=0.314
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0907->0.0900 ratio=0.993 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=4989 loss_u=2.339 loss_a=0.313
+[TTA] epoch 2/3 used=9978 loss_u=2.318 loss_a=0.317
+[TTA] epoch 3/3 used=14967 loss_u=2.290 loss_a=0.315
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.1010->0.1034 ratio=1.024 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=2984 loss_u=2.311 loss_a=0.313
+[TTA] epoch 2/3 used=5968 loss_u=2.298 loss_a=0.314
+[TTA] epoch 3/3 used=8952 loss_u=2.273 loss_a=0.314
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0942->0.0938 ratio=0.996 accept=False
+[TTA-GUARD] rollback to pre-TTA state
+[CLUSTER-CAP-CORE] cores=0 core_members=0
+[CLUSTER-CAP] probes=0 hit_leaves=0 cons=0
+[TTA-RESET] snapshot saved
+[TTA] epoch 1/3 used=2225 loss_u=2.339 loss_a=0.313
+[TTA] epoch 2/3 used=4450 loss_u=2.317 loss_a=0.321
+[TTA] epoch 3/3 used=6675 loss_u=2.309 loss_a=0.314
+[TTA] done clusters=10 epochs=3 lr=1e-05 anchor_w=10.0
+[TTA-GUARD] pos_rate=0.0881->0.0881 ratio=1.000 accept=False
+[TTA-GUARD] rollback to pre-TTA state

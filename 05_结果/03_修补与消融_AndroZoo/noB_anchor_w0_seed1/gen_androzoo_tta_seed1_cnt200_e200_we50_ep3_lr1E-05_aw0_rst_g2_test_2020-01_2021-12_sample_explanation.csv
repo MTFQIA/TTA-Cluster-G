@@ -1,0 +1,24 @@
+date	Correct	Wrong	Benign	Mal	New_fam_cnt	New_fam	Unique_fam
+2020-01	122	78	178	22	4	lockscreen	benign,windows,lockscreen,execdownload,hiddad,resharer,packed,clicks,adware,smspay
+2020-02	118	82	198	2	0		benign,execdownload,smsreg
+2020-03	124	76	191	9	0		benign,infosteal,wapron,ewind,adware,boogr,fakeapp
+2020-04	91	109	178	22	0		benign,adware,infosteal,hiddad,smsreg,execdownload,packed,clicks
+2020-05	104	96	156	44	2	fakeadblocker,gsreg	benign,resharer,fakeadblocker,packed,execdownload,infosteal,adware,smforw,necro,smspay,hiddad,clicks,wapron,tool,gsreg,fakeapp
+2020-06	75	125	160	40	0		benign,styricka,execdownload,infosteal,mobtool,hqwar,wapron,smsreg,ewind,adware,packed,smspay,clicks,resharer
+2020-07	134	66	197	3	0		benign,infosteal,execdownload,spyware
+2020-08	97	103	167	33	0		adware,benign,ewind,infosteal
+2020-09	91	109	187	13	1	vmvol	benign,infosteal,hqwar,execdownload,vmvol,hiddad,adware
+2020-10	36	164	197	3	0		benign,execdownload,hqwar
+2020-11	180	20	96	104	10	fakecop	benign,execdownload,infosteal,fakecop,ewind,adware,boogr,smspay,mobtool,smforw,smsreg,fakeadblocker,styricka,packed
+2020-12	104	96	188	12	0		benign,adware,ewind
+2021-01	104	96	182	18	12	droiddreamlight,droidkungfu,geinimi	geinimi,droiddreamlight,droidkungfu,benign,packed,execdownload,adware
+2021-02	107	93	172	28	1	spyagent	benign,packed,infosteal,joker,execdownload,spyagent,adware,ransomware,fakeapp
+2021-03	98	102	161	39	13	gustuff,mobby	benign,infosteal,gustuff,joker,adware,mobby
+2021-04	110	90	131	69	10	spymax,smsthief,ibec,polph	benign,execdownload,infosteal,adware,smsthief,packed,fakeapp,clicks,polph,spymax,joker,ibec
+2021-05	32	168	184	16	0		benign,infosteal,joker,execdownload,unknown,fakeapp
+2021-06	122	78	156	44	0		benign,infosteal,execdownload,lockscreen,smspay,triada,packed,adware,droidkungfu,hiddad,joker,jocker
+2021-07	158	42	179	21	2	exploit	benign,infosteal,joker,exploit,execdownload,droidkungfu,jocker
+2021-08	147	53	151	49	0		benign,spyware,clicks,fakeadblocker,adware,execdownload,infosteal
+2021-09	129	71	136	64	0		benign,infosteal,execdownload,adware,hiddad,ewind,packed,smsreg,smspay
+2021-10	79	121	141	59	0		benign,execdownload,infosteal
+2021-11	193	7	155	45	1	server	execdownload,benign,spyware,infosteal,packed,wroba,smsreg,piom,wapron,adware,clicks,server

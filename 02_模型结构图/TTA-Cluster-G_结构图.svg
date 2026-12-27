@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="960" viewBox="0 0 1900 960">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333"/>
+    </marker>
+    <marker id="arrowGray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#888"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1900" height="960" fill="#ffffff"/>
+  <style>
+    text { font-family: "Microsoft YaHei", "SimHei", sans-serif; fill: #222; }
+    .box { fill: #fafafa; stroke: #333; stroke-width: 2; }
+    .box2 { fill: #f4f7fb; stroke: #333; stroke-width: 1.5; }
+    .box3 { fill: #f5faf5; stroke: #333; stroke-width: 1.5; }
+    .box4 { fill: #fdf5f5; stroke: #333; stroke-width: 1.5; }
+    .line { fill: #ffffff; stroke: #333; stroke-width: 1.5; }
+    .t { font-size: 18px; font-weight: 600; }
+    .s { font-size: 16px; }
+    .n { font-size: 14px; fill: #444; }
+    .b { font-weight: 600; }
+    .ar { stroke: #333; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+    .arg { stroke: #888; stroke-width: 2; stroke-dasharray: 6 5; fill: none; marker-end: url(#arrowGray); }
+  </style>
+
+  <!-- title -->
+  <text x="60" y="34" class="t">TTA-Cluster-G 结构图（最终版 ABCD）</text>
+
+  <!-- ================= Model box ================= -->
+  <rect x="60" y="60" width="1680" height="230" rx="12" class="box"/>
+  <text x="84" y="94" class="t">分层对比学习模型（Chen HCC 骨架）</text>
+  <text x="470" y="94" class="n">θ = { enc, g }</text>
+
+  <!-- input -->
+  <rect x="100" y="122" width="190" height="76" rx="8" class="line"/>
+  <text x="195" y="152" text-anchor="middle" class="s b">输入样本 x</text>
+  <text x="195" y="176" text-anchor="middle" class="n">训练 / 当月池</text>
+  <path d="M 290 160 L 338 160" class="ar"/>
+
+  <!-- encoder -->
+  <rect x="340" y="120" width="350" height="80" rx="8" class="box2"/>
+  <text x="515" y="152" text-anchor="middle" class="s b">编码器 enc</text>
+  <text x="515" y="176" text-anchor="middle" class="n">512 → 384 → 256 → 128（ReLU）</text>
+  <path d="M 690 160 L 738 160" class="ar"/>
+
+  <!-- z -->
+  <rect x="740" y="128" width="200" height="64" rx="8" class="line"/>
+  <text x="840" y="154" text-anchor="middle" class="s b">嵌入 z</text>
+  <text x="840" y="176" text-anchor="middle" class="n">z = enc(x) ∈ R^128</text>
+  <path d="M 940 160 L 988 160" class="ar"/>
+
+  <!-- classifier -->
+  <rect x="990" y="120" width="360" height="80" rx="8" class="box2"/>
+  <text x="1170" y="152" text-anchor="middle" class="s b">分类器 g</text>
+  <text x="1170" y="176" text-anchor="middle" class="n">128 → 100 → 100 → 2（ReLU + Softmax）</text>
+  <path d="M 1350 160 L 1398 160" class="ar"/>
+
+  <!-- P -->
+  <rect x="1400" y="128" width="290" height="64" rx="8" class="line"/>
+  <text x="1545" y="154" text-anchor="middle" class="s b">恶意概率 P</text>
+  <text x="1545" y="176" text-anchor="middle" class="n">P = g(enc(x))</text>
+
+  <text x="900" y="230" text-anchor="middle" class="s">基础训练：L_hc（层次对比）+ λ·L_ce；每月在 D_l 上 warm-start 更新 enc / g</text>
+  <text x="900" y="256" text-anchor="middle" class="n">测试时 θ 可被 TTA-Cluster-G 临时修改；临时簇头 h_aux 训练后丢弃</text>
+
+  <!-- model -> losses -->
+  <path d="M 1545 192 L 1545 304 L 230 304 L 230 390" class="ar"/>
+  <path d="M 840 192 L 840 316 L 560 316 L 560 390" class="ar"/>
+
+  <!-- ================= Loss box ================= -->
+  <rect x="60" y="330" width="690" height="540" rx="12" class="box"/>
+  <text x="84" y="366" class="t">训练损失函数</text>
+
+  <rect x="100" y="390" width="260" height="110" rx="8" class="box2"/>
+  <text x="230" y="438" text-anchor="middle" class="s b">交叉熵损失 L_ce</text>
+  <text x="230" y="464" text-anchor="middle" class="n">输入：P 与真实标签 y</text>
+
+  <rect x="400" y="390" width="260" height="110" rx="8" class="box2"/>
+  <text x="530" y="438" text-anchor="middle" class="s b">层次对比损失 L_hc</text>
+  <text x="530" y="464" text-anchor="middle" class="n">输入：z 与家族标签</text>
+
+  <path d="M 230 500 L 300 580" class="ar"/>
+  <path d="M 530 500 L 460 580" class="ar"/>
+
+  <rect x="140" y="580" width="480" height="72" rx="8" class="line"/>
+  <text x="380" y="622" text-anchor="middle" class="s b">总损失 L = L_hc + λ · L_ce</text>
+
+  <path d="M 140 616 L 30 616 L 30 230 L 58 230" class="ar"/>
+  <text x="70" y="684" class="n b">反向传播：更新 enc 与 g</text>
+
+  <rect x="100" y="710" width="620" height="100" rx="8" fill="#fafafa" stroke="#999" stroke-width="1.5"/>
+  <text x="120" y="748" class="n">L_hc 提供家族感知的嵌入结构；L_ce 校准恶意概率输出</text>
+  <text x="120" y="778" class="n">两路损失共同反向传播，更新编码器 enc 与分类器 g</text>
+
+  <!-- ================= Active learning + TTA box ================= -->
+  <rect x="780" y="330" width="960" height="540" rx="12" class="box"/>
+  <text x="804" y="366" class="t">月度主动学习与 TTA-Cluster-G</text>
+
+  <!-- TTA panel -->
+  <rect x="800" y="380" width="920" height="268" rx="10" class="box"/>
+  <text x="816" y="404" class="s b">评估前：TTA-Cluster-G（A + B + C + D，临时适配）</text>
+  <text x="816" y="427" class="n">输入：当月未标注池 X_t（x, z, P）与已标注集 D_l（x_l, y_l，训练年 + ⑦ 累积）</text>
+  <text x="816" y="451" class="n">① 快照 θ 与 CPU/CUDA RNG；r_pre = mean_{X_t}[ P(x) ≥ 0.5 ]</text>
+  <text x="816" y="475" class="n">② 对 X_t 原始特征做 SVD-50 + 稳定性 KMeans → 簇编号 c(x)；临时簇头 h_aux：z → k 个簇</text>
+
+  <rect x="816" y="486" width="888" height="34" rx="6" class="box2"/>
+  <text x="1260" y="508" text-anchor="middle" class="n b">L_TTA = CE( h_aux(z), c(x) ) + 10 · CE( g(z_l), y_l )，z_l = enc(x_l)　[A 簇辅助 · B Anchor]</text>
+
+  <text x="816" y="544" class="n">③ TTA 后重算 r_post = mean_{X_t}[ P′(x) ≥ 0.5 ]；C 闸门：r_post ≥ 2 · r_pre ？</text>
+
+  <rect x="816" y="556" width="430" height="54" rx="6" class="box3"/>
+  <text x="832" y="578" class="n b">接受 θ′</text>
+  <text x="832" y="596" class="n">用适配模型完成 ⑤⑥；随后 D 恢复 θ 与 RNG</text>
+
+  <rect x="1260" y="556" width="460" height="54" rx="6" class="box4"/>
+  <text x="1276" y="578" class="n b">拒绝：立即回滚</text>
+  <text x="1276" y="596" class="n">恢复 θ / RNG；用原模型完成 ⑤⑥</text>
+
+  <text x="816" y="632" class="n">④ 闸门只用未标注池预测，不使用测试标签</text>
+
+  <!-- active rows -->
+  <rect x="800" y="660" width="920" height="42" rx="6" class="line"/>
+  <text x="818" y="687" class="n">⑤ 当月评估：FNR / FPR / F1（使用闸门后的当前模型）</text>
+  <rect x="800" y="710" width="920" height="42" rx="6" class="line"/>
+  <text x="818" y="737" class="n">⑥ 簇上限伪损失选样 200/月（沿用当月 SVD-50+KMeans 簇）：伪损失排序 + 每簇上限 max(5, 2×公平份额)</text>
+  <rect x="800" y="760" width="920" height="42" rx="6" class="line"/>
+  <text x="818" y="787" class="n">⑦ 人工标注 200 个样本，并加入已标注集 D_l</text>
+  <rect x="800" y="810" width="920" height="42" rx="6" class="line"/>
+  <text x="818" y="837" class="n">⑧ D 恢复 θ/RNG（若已接受适配）→ 在 D_l 上 warm-start 更新 enc / g；下一月重入 TTA</text>
+
+  <!-- model -> TTA/eval/select -->
+  <path d="M 1640 290 L 1640 380" class="ar"/>
+  <text x="1630" y="316" text-anchor="end" class="n">X_t：x, z, P</text>
+
+  <!-- active -> model: update weights -->
+  <path d="M 1740 831 L 1776 831 L 1776 150 L 1742 150" class="ar"/>
+  <text x="1788" y="446" class="n">更新模型权重</text>
+  <text x="1788" y="466" class="n">warm-start</text>
+
+  <!-- footer -->
+  <rect x="60" y="890" width="1680" height="50" rx="8" fill="#fafafa" stroke="#999" stroke-width="1.5"/>
+  <text x="80" y="921" class="n">组件：A 簇辅助 TTA · B Anchor · C 方向性闸门（r_post ≥ 2·r_pre） · D 临时重置 / RNG 恢复</text>
+</svg>

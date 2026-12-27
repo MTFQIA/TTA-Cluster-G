@@ -1,0 +1,8 @@
+﻿=== queue start 2026-12-25 20:53:28 ===
+1/5 AndroZoo BCD(noA/anchor-only) seed1 exit=0 2026-12-25 23:00:59
+2/5 AndroZoo ACD(noB/anchor_w0) seed1 exit=0 2026-12-26 01:07:20
+3/5 APIGraph BCD(noA/anchor-only) seed1 exit=0 2026-12-26 06:04:09
+=== resume after power loss 2026-12-26 08:20:00 (interrupted noB archived to tta_apigraph_abl_noB_seed1_intr_20261226) ===
+4/5 APIGraph ACD(noB/anchor_w0) seed1 exit=0 2026-12-26 13:11:44
+5/5 APIGraph ABD(noC/noguard) seed1 exit=0 2026-12-26 18:05:03
+=== queue finished 2026-12-26 18:05:03 ===

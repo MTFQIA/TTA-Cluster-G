@@ -1,0 +1,72 @@
+date	Correct	Wrong	Benign	Mal	New_fam_cnt	New_fam	Unique_fam
+2013-01	145	55	186	14	3	umpay,gedma	benign,adware,gappusin,airpush,fakeplayer,gedma,plankton,umpay,leadbolt,fujacks,viser,adwo
+2013-02	172	28	147	53	6	smsagent,cellagent,uupay,adsms	benign,airpush,exploit,adware,viser,smssend,smsagent,ganlet,adsms,kuguo,ginmaster,fakeinst,gappusin,smsreg,uupay,domob,jsmshider,smskey,opfake,cellagent
+2013-03	171	29	136	64	10	wifikill,droiddreamlight,skplanet,porfa,pincer,bintal	benign,skplanet,adware,smssend,airpush,unknown,fakeangry,smskey,leadbolt,porfa,opfake,gappusin,smsagent,exploit,domob,smsreg,droiddreamlight,nandrobox,bintal,youmi,ginmaster,viser,wifikill,plankton,pincer
+2013-04	168	32	120	80	8	faketoken,dowgin,perkel,spybubble,anforen,helos,smsir	smsreg,kuguo,benign,fakeinst,leadbolt,gappusin,pincer,exploit,smsagent,spybubble,dowgin,adware,unknown,smssend,ksapp,airpush,viser,youmi,smskey,execdownload,opfake,perkel,faketoken,anforen,helos,smsir
+2013-05	153	47	162	38	6	pushad,skymobi,igexin,kyview,fakeguard,smforw	gappusin,benign,smssend,skymobi,smskey,rediassi,fakeguard,adware,unknown,smsreg,exploit,pushad,leadbolt,airpush,perkel,igexin,umpay,smforw,smsagent,kyview
+2013-06	170	30	155	45	7	usatek,vidro,revmob,vmvol,oveead,boqx,gonesixty	adware,benign,smsreg,perkel,airpush,smskey,gonesixty,fakeangry,smssend,jsmshider,zitmo,exploit,vidro,vmvol,spybubble,usatek,fakeinst,wifikill,kuguo,hipposms,revmob,boqx,oveead
+2013-07	178	22	178	22	3	dianle,feejar,spyware	benign,spyware,smsreg,kuguo,gappusin,smskey,dianle,fakeinst,feejar,kyview,mobiletx,smssend,unknown,vmvol,exploit,opfake
+2013-08	182	18	173	27	13	androrat,badok,mogap,vietsms,mseg,uten,phosty,juzi	benign,viser,boqx,kyview,adware,gappusin,mseg,smssend,juzi,androrat,vietsms,ksapp,badok,mogap,uten,kuguo,smsreg,airpush,imlog,phosty,smforw
+2013-09	153	47	168	32	6	ansca,minimob,systush,spam,fakekrb,cardserv	youmi,smsreg,benign,ansca,fakekrb,minimob,nandrobox,opfake,adware,fakeangry,airpush,systush,kyview,boqx,smskey,cardserv,execdownload,gappusin,spam,umpay
+2013-10	156	44	131	69	4	wroba,goldentouch,callflakes,rakys	benign,dowgin,smssend,mseg,droiddreamlight,adware,airpush,opfake,wroba,leadbolt,exploit,gamex,fakeplayer,cardserv,gappusin,skymobi,androrat,smsreg,goldentouch,callflakes,hipposms,fakeinst,rakys
+2013-11	147	53	123	77	9	infosteal,gumen,univert	gumen,kyview,benign,adware,smssend,airpush,smforw,callflakes,dowgin,leadbolt,exploit,kuguo,ksapp,domob,gappusin,infosteal,mseg,pushad,nandrobox,univert,smskey
+2013-12	171	29	135	65	10	admogo,packed,trackplus	opfake,benign,adware,minimob,boqx,smssend,adwo,smsreg,wooboo,airpush,domob,smsagent,nandrobox,gappusin,trackplus,admogo,unknown,packed,cardserv,leadbolt
+2014-01	154	46	115	85	4	fobus,smsthief,marcher,appoffer	fobus,airpush,smsreg,benign,adware,youmi,kyview,fakeinst,nandrobox,leadbolt,igexin,smsthief,viser,minimob,umpay,smskey,smssend,execdownload,appoffer,mseg,skymobi,opfake,revmob,marcher,ginmaster
+2014-02	152	48	89	111	9	clicks,secapk,mecor,ewind	adware,secapk,smsreg,adwo,benign,gappusin,dowgin,unknown,leadbolt,viser,airpush,fobus,opfake,igexin,clicks,fakeapp,ginmaster,smssend,domob,mseg,packed,fakeinst,minimob,ewind,smsagent,mecor,smskey,revmob,youmi
+2014-03	151	49	136	64	3	soceng,sms,gizmo	benign,smsreg,airpush,minimob,adware,sms,youmi,kyview,igexin,packed,viser,domob,kuguo,opfake,cardserv,smssend,dowgin,gappusin,smskey,androrat,gizmo,soceng,dnotua,mseg,unknown
+2014-04	167	33	165	35	4	phonespy,cimsci,smcc,pandaad	benign,airpush,secapk,smskey,smsreg,gappusin,phonespy,smcc,smsagent,minimob,pandaad,unknown,marcher,adware,domob,skymobi,smssend,mecor,cimsci,dnotua,fakeinst
+2014-05	166	34	123	77	2	simplocker,droidwatcher	benign,viser,smssend,skymobi,umpay,domob,smsreg,mecor,airpush,adware,mseg,opfake,dowgin,plankton,droidwatcher,youmi,kyview,vidro,fakeinst,smsagent,simplocker,kuguo,exploit
+2014-06	173	27	146	54	5	robtes,tebak,commplat,alycunis,adflex	infosteal,benign,airpush,minimob,simplocker,adware,mecor,commplat,adflex,packed,smforw,alycunis,robtes,opfake,exploit,smssend,tebak
+2014-07	164	36	133	67	2	smscmd,svpeng	benign,airpush,smscmd,domob,sms,vmvol,adware,systush,mecor,adflex,umpay,kyview,infosteal,smsreg,svpeng,cimsci,dowgin,unknown,packed,smssend,admogo
+2014-08	165	35	72	128	7	ransomware,fengvi,tekwon	benign,smsreg,gappusin,cimsci,dowgin,koomer,airpush,domob,mecor,exploit,adware,minimob,youmi,packed,tekwon,opfake,kyview,smssend,ransomware,simplocker,smsagent,fengvi,adflex,secapk,spyware,tool,commplat,kuguo
+2014-09	175	25	111	89	7	webapp,systemmonitor,helir,lime,dials,gidix	tekwon,benign,simplocker,skymobi,execdownload,smsreg,adware,lime,umpay,packed,youmi,gappusin,gidix,feejar,svpeng,adflex,mecor,spyware,airpush,dowgin,systemmonitor,helir,secapk,unknown,smssend,pandaad,smskey,webapp,smsthief,dials,fakeflash
+2014-10	172	28	119	81	2	cajino,cova	benign,adwo,minimob,airpush,adware,smssend,cova,smforw,fobus,mecor,youmi,spyware,cajino,smsreg,webapp,fakeinst,gappusin,mseg,exploit,systemmonitor,opfake,hipposms,smsthief,dowgin,dials
+2014-11	168	32	106	94	3	dalik,nqshield,smsspy	airpush,dalik,benign,dowgin,secapk,umpay,svpeng,adware,systemmonitor,smsreg,mecor,webapp,smsspy,feejar,gappusin,smssend,spyware,youmi,unknown,nqshield,exploit,skymobi,kuguo,smforw,koomer,opfake
+2014-12	185	15	145	55	0		benign,smsreg,dowgin,boqx,exploit,minimob,secapk,gappusin,airpush,mecor,youmi,smsspy,umpay,spyware,unknown,execdownload,kuguo,adware,sms,smssend
+2015-01	166	34	147	53	11	dianjin,zdtad,mobidash,sandr,qysly,gorpo	benign,airpush,gorpo,youmi,dianjin,smsreg,adware,mecor,dowgin,qysly,sandr,smssend,zdtad,secapk,packed,mobidash
+2015-02	165	35	146	54	2	smspay,shedun	secapk,benign,umpay,packed,smsreg,nqshield,dowgin,mecor,systemmonitor,infosteal,opfake,execdownload,smssend,airpush,skymobi,unknown,shedun,smspay,adware,nandrobox
+2015-03	172	28	125	75	9	anydown,spyoo,qumi,apptrack,dingwe,tediss,vnapstore	smscmd,secapk,systemmonitor,windows,benign,packed,execdownload,adware,smsreg,mecor,minimob,youmi,airpush,igexin,apptrack,spyoo,qumi,anydown,dingwe,fobus,unknown,smssend,tediss,exploit,opfake,gappusin,kuguo,dowgin,vnapstore
+2015-04	170	30	168	32	3	fictus	benign,smsreg,fictus,gappusin,adware,mecor,dowgin,secapk,minimob,smssend,adwo,unknown,adflex,domob,viser
+2015-05	170	30	155	45	8	reaper,kalfere,styricka,autoins,coudw,nineap,babyjc	minimob,styricka,benign,gappusin,adware,reaper,smsreg,adwo,nqshield,coudw,autoins,mecor,babyjc,smsspy,adflex,smssend,kalfere,airpush,nineap,execdownload,exploit,tekwon
+2015-06	178	22	133	67	1	fadeb	benign,smsreg,dials,secapk,opfake,domob,adflex,fadeb,gedma,airpush,mecor,exploit,smforw,smssend,viser,kyview
+2015-07	177	23	155	45	1	xynyin	benign,execdownload,xynyin,smsthief,smssend,wooboo,mecor,gappusin,mobidash,adware,adflex,airpush,tediss,exploit,ewind
+2015-08	185	15	140	60	10	levida,triada,lockscreen,rootnik,reptilicus,bips	benign,kalfere,levida,smsreg,shedun,dials,infosteal,spyware,sms,reptilicus,mecor,rootnik,smssend,opfake,adware,execdownload,airpush,youmi,fakeinst,bips,minimob,lockscreen,triada,smforw
+2015-09	171	29	108	92	9	guerrilla,torec,seldor,linux,sivu,rooter,sprovider,callpay	admogo,ewind,benign,youmi,torec,sprovider,smssend,callpay,umpay,mecor,unknown,adware,dnotua,airpush,leadbolt,smsreg,execdownload,guerrilla,smsthief,webapp,opfake,smspay,seldor,clicks,rooter,smforw,secapk,sivu,dianle,uten,linux,smsspy,adflex,skymobi,ransomware,spyware,fictus,dowgin,svpeng,kyview
+2015-10	179	21	167	33	3	server,gmobi,baiduprotect	baiduprotect,svpeng,benign,guerrilla,packed,rootnik,server,smsagent,mecor,adflex,smspay,seldor,opfake,dowgin,cimsci,smsreg,lockscreen,gmobi,adware
+2015-11	180	20	177	23	3	slocker,jisut,fusob	benign,clicks,ransomware,infosteal,slocker,fusob,opfake,mecor,lockscreen,jisut,airpush,smssend,packed,smsreg
+2015-12	168	32	107	93	12	congur,acecard,stagefright,kidlogger,norex,wificrack	minimob,admogo,benign,adware,sprovider,windows,mecor,norex,youmi,execdownload,kidlogger,fusob,fakeapp,lockscreen,ransomware,opfake,slocker,fictus,linux,congur,ewind,triada,smspay,smsreg,packed,kuguo,acecard,secapk,mobidash,wificrack,fadeb,infosteal,smsspy,stagefright,exploit
+2016-01	173	27	168	32	0		adflex,benign,smsreg,minimob,tekwon,plankton,adware,fictus,admogo,fakeapp,mecor,rooter,packed,ewind,fakeinst,youmi,rootnik,opfake,clicks,linux
+2016-02	184	16	185	15	1	xinyinhe	adflex,benign,xinyinhe,smssend,mecor,execdownload,spyware,gappusin
+2016-03	178	22	177	23	14	cnzz,hypay,wapron,revo,ztorg,cooee	benign,adware,hypay,airpush,cooee,ztorg,revo,sprovider,dianjin,minimob,wapron,execdownload,dowgin,exploit,cnzz,smsreg
+2016-04	180	20	159	41	2	cepsbot,tispy	benign,unknown,apptrack,lockscreen,smsreg,spyware,adware,tispy,sprovider,fakeinst,minimob,viser,cepsbot,execdownload,server
+2016-05	175	25	180	20	1	small	benign,fakeapp,small,smsreg,execdownload,smsthief,adware,cepsbot,ztorg,lockscreen,packed,gorpo,apptrack,unknown
+2016-06	190	10	193	7	3	joye,syringe	benign,adware,joye,mseg,smsreg,syringe
+2016-07	184	16	175	25	3	loodos,becou,odpa	airpush,small,benign,becou,smsreg,leadbolt,adware,smssend,smsthief,loodos,smspay,opfake,execdownload,smsagent,odpa,adflex
+2016-08	168	32	166	34	6	pornvideo,hiddad	hiddad,smspay,styricka,execdownload,sprovider,ewind,benign,rooter,adware,pornvideo,smsreg,rootnik,wapron,exploit,kalfere,mobidash,admogo,airpush
+2016-09	172	28	137	63	11	hiddenapp,blouns,batmobi	benign,hypay,blouns,adware,smsreg,minimob,batmobi,ztorg,mseg,execdownload,admogo,fakeapp,smssend,smsspy,small,fakeinst,hiddad,smspay,hiddenapp
+2016-10	180	20	173	27	4	tencentprotect,mobisec,ramnit	infosteal,benign,adware,smsreg,cimsci,mobisec,tencentprotect,smspay,rootnik,ramnit,mobidash,hiddad
+2016-11	177	23	103	97	6	hiddenads,skygofree,duad,stealthcell,avpass,yeahmobi	systemmonitor,smsreg,benign,kuguo,adware,execdownload,hiddenads,tool,duad,skygofree,syringe,gappusin,smsspy,tencentprotect,stealthcell,opfake,yeahmobi,avpass,pornvideo,infosteal,umpay,sprovider,fakeapp,youmi,styricka,hiddad,dowgin,apptrack,wapron,vnapstore,dnotua,airpush,smssend,mobidash,ewind,windows,fakeinst
+2016-12	170	30	165	35	2	zadmo,pipe	benign,pipe,adware,execdownload,smsreg,phonespy,mobidash,wapron,gumen,dowgin,fakeapp,gappusin,syringe,fakeinst,secapk,zadmo
+2017-01	176	24	173	27	5	batmob,youku,cyfin,virut,silentinstaller	benign,smsreg,sms,smsthief,tool,mobidash,guerrilla,gappusin,fakeapp,adware,kalfere,syringe,cyfin,batmob,silentinstaller,virut,youku,spyware
+2017-02	176	24	171	29	1	dowloader	benign,clicks,airpush,dowloader,smsreg,adware,gappusin,hiddad,execdownload,hypay,dowgin,vmvol,smskey,shedun,opfake,baiduprotect,mobidash,smssend,fakeapp
+2017-03	171	29	143	57	4	hasad,subspod,mobipast	adware,benign,mobidash,ztorg,hasad,smssend,unknown,wapron,hiddad,fakeapp,adflex,subspod,smsreg,youmi,shedun,execdownload,hiddenapp,airpush,webapp,kyview,mobipast
+2017-04	174	26	123	77	3	xafekopy,lezok,piom	subspod,ewind,benign,adware,hypay,execdownload,hiddad,smsreg,gappusin,mobidash,fakeinst,kuguo,spyware,lezok,clicks,syringe,linux,qysly,packed,infosteal,unknown,xafekopy,sprovider,smssend,piom,fictus
+2017-05	187	13	138	62	2	mobby,soundy	small,mobidash,benign,adware,ramnit,smforw,mobby,infosteal,spyware,sprovider,clicks,unknown,packed,execdownload,kyview,smsreg,apptrack,windows,fakeapp,styricka,triada,soundy,fakeinst,smsspy
+2017-06	187	13	127	73	3	frupi,inmobi,loki	smsreg,benign,mobidash,lockscreen,kyview,fakeapp,adware,smspay,packed,frupi,fakeinst,unknown,pornvideo,inmobi,windows,hiddad,sprovider,smsspy,execdownload,viser,loki,infosteal,vmvol,smsagent,styricka,gappusin,kuguo
+2017-07	183	17	128	72	6	secneo,yoga,virus,hiddapp	benign,adware,mobidash,hiddenapp,execdownload,smforw,hiddapp,hiddad,apptrack,spyware,baiduprotect,windows,guerrilla,smsreg,virus,ewind,dowgin,smspay,unknown,infosteal,qysly,tencentprotect,triada,fakeapp,ramnit,cova,lockscreen,yoga,gappusin,smsagent,smskey,secneo
+2017-08	184	16	187	13	2	lotusid,wannacry	benign,lockscreen,yoga,sms,youmi,infosteal,tool,mobidash,adware,wannacry,lotusid,smsreg
+2017-09	190	10	153	47	1	appad	benign,mobby,execdownload,appad,fakeapp,mobidash,ransomware,adware,packed,smsreg,hiddad,gappusin,hiddapp,shedun,triada,sprovider,lezok
+2017-10	178	22	132	68	1	boogr	benign,fakeapp,adware,lockscreen,mobidash,windows,spyware,hiddenapp,hiddapp,tool,fictus,shedun,smssend,ewind,boogr,yoga,smsreg,hiddad,dowgin,ransomware,smsagent
+2017-11	190	10	147	53	2	miner,cynos	fakeapp,benign,miner,gappusin,mobidash,hiddad,styricka,guerrilla,tencentprotect,smspay,sprovider,smsreg,rooter,yoga,execdownload,linux,infosteal,wapron,ewind,unknown,adwo,dnotua,adware,clicks,cynos,shedun,lockscreen
+2017-12	183	17	184	16	1	lockerpin	lockerpin,smssend,benign,execdownload,gappusin,wapron,smsreg,dnotua,clicks,packed,hiddad,ewind
+2018-01	187	13	174	26	0		benign,execdownload,smsspy,lockscreen,clicks,youmi,autoins,adware,smsreg,miner
+2018-02	183	17	141	59	2	vpsdrop,hqwar	dowgin,windows,ewind,benign,cynos,secapk,adware,execdownload,rootnik,vpsdrop,smsreg,wapron,hiddad,tencentprotect,packed,smssend,shedun,clicks,mobidash,yoga,miner,hqwar,youmi
+2018-03	186	14	183	17	2	reddawn,fakefort	benign,syringe,adware,hiddad,hypay,gappusin,fakefort,yoga,mobidash,reddawn,dowgin
+2018-04	186	14	190	10	2	mining,desertscorpion	benign,dowgin,fakeapp,wapron,desertscorpion,miner,mining
+2018-05	185	15	186	14	1	blacklister	benign,smsreg,exploit,packed,dowgin,fakeapp,hypay,dnotua,fakefort,lockscreen,blacklister
+2018-06	157	43	153	47	3	mobtes,belesak	benign,infosteal,exploit,smszombie,adware,robtes,belesak,fakeinst,phonespy,smssend,mobtes,hiddenapp,execdownload,congur,packed,lockscreen
+2018-07	191	9	183	17	4	elite,metasploit,hidden	benign,dowgin,lockscreen,unknown,smforw,baiduprotect,opfake,hidden,smsreg,hiddad,airpush,elite,metasploit
+2018-08	188	12	195	5	0		benign,adware,fakeapp,ramnit,mobidash
+2018-09	171	29	176	24	0		benign,execdownload,hiddad,dnotua,clicks,styricka,smspay,adware,fakeapp,apptrack
+2018-10	113	87	88	112	1	dnouta	benign,execdownload,fakeapp,dnotua,dnouta,smsreg,wapron,secapk,windows,shedun,piom,smspay,unknown,yoga,kyview
+2018-11	187	13	138	62	0		benign,packed,youmi,dnotua,gappusin,adwo,smsreg,execdownload,styricka,wapron,kyview,virus,smsspy,shedun,adware,fakeapp,dowgin
