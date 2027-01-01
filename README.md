@@ -9,7 +9,7 @@ TTA-Cluster-G 是一个面向概念漂移的主动学习与测试时适配方法
 - **C — 方向性接受闸门**：比较 TTA 前后的未标注池预测阳性率 `r_pre`、`r_post`；`r_post ≥ 2 × r_pre` 接受适配，否则回滚。闸门不使用测试标签。
 - **D — 临时适配与 RNG 恢复**：适配只作用于当月评估/选样；接受适配时在选样后、warm-start 前恢复模型快照与 CPU/CUDA RNG，拒绝时在评估前立即恢复，避免权重和随机数流跨月累积。
 
-组件说明、公式和完整算法见 [01_文档/01_方法说明.md](01_文档/01_方法说明.md)，模型结构图见 [02_模型结构图/TTA-Cluster-G_结构图.svg](02_模型结构图/TTA-Cluster-G_结构图.svg)。
+组件说明、公式和完整算法见 [01_文档/01_方法说明.md](01_文档/01_方法说明.md)，方法总体框架图见 [02_模型结构图/TTA-Cluster-G_方法框架.png](02_模型结构图/TTA-Cluster-G_方法框架.png)，详细数据流结构图见 [02_模型结构图/TTA-Cluster-G_结构图.svg](02_模型结构图/TTA-Cluster-G_结构图.svg)。
 
 ## 最终结果
 
@@ -21,13 +21,13 @@ TTA-Cluster-G 是一个面向概念漂移的主动学习与测试时适配方法
 | APIGraph | CITADEL 2025 | 11.17 | 0.30% | 92.55 |
 | APIGraph | Chen 2023 | 11.52（三运行 11.31±0.56） | 0.46% | 91.61（三运行 91.82±0.29） |
 | APIGraph | ALPHA 2026 | 15.17 | 0.67% | 88.51 |
-| APIGraph | Transcendent 2017 | 16.96 | 0.57% | 87.93 |
+| APIGraph | Transcend 2017 | 16.96 | 0.57% | 87.93 |
 | APIGraph | CADE 2021 | 23.14 | 0.66% | 83.61 |
 | AndroZoo | **TTA-Cluster-G（本文）** | **24.45 ± 2.48** | 0.465 ± 0.222% | **83.38 ± 1.23** |
 | AndroZoo | Chen 2023 | 31.70 | 0.35% | 77.38 ± 3.21 |
 | AndroZoo | CITADEL 2025 | 39.41 | 0.41% | 69.75 |
 | AndroZoo | ALPHA 2026 | 44.67 | 0.51% | 66.27 |
-| AndroZoo | Transcendent 2017 | 44.15 | 0.54% | 65.96 |
+| AndroZoo | Transcend 2017 | 44.15 | 0.54% | 65.96 |
 | AndroZoo | CADE 2021 | 56.98 | 0.64% | 54.18 |
 
 结论要点：
@@ -52,7 +52,8 @@ TTA-Cluster-G/
 │  ├─ 06_开发与修补记录.md           从初始 TTA 到最终版的迭代记录
 │  └─ 07_结果明细表.md               所有结果目录的逐项指标重算表
 ├─ 02_模型结构图/
-│  └─ TTA-Cluster-G_结构图.svg
+│  ├─ TTA-Cluster-G_方法框架.png    论文图1风格的方法总体框架
+│  └─ TTA-Cluster-G_结构图.svg      详细数据流结构图
 ├─ 03_代码/
 │  ├─ README.md                      代码入口与依赖说明
 │  └─ active-learning-copy/          源码快照（含 data/ 放置说明）
